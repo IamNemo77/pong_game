@@ -1,0 +1,9 @@
+public class test{
+    public static void main(string args[]){
+        int = i;
+        while(i<=10){
+            System.out.println("Hello World");
+            i++
+        }
+    }
+}

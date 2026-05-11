@@ -1,0 +1,29 @@
+g++ main.cpp Game.cpp Paddle.cpp Ball.cpp Render.cpp -o PongGame -lgdi32 -mwindows -std=c++11
+
+
+taskkill /IM PongGame.exe /F 2>nul & g++ main.cpp Game.cpp Paddle.cpp Ball.cpp Render.cpp -o PongGame -lgdi32 -mwindows -std=c++11
+
+g++ main.cpp Game.cpp Paddle.cpp Ball.cpp Render.cpp -o PongGame -lgdi32 -mwindows -std=c++11
+
+g++ main.cpp Game.cpp Paddle.cpp Ball.cpp Render.cpp -o PongGame -lgdi32 -lwinmm -mwindows -std=c++11
+
+g++ main.cpp Ball.cpp Game.cpp Paddle.cpp Render.cpp -o PongGame -mwindows -lwinmm -lgdi32 -std=c++11
+
+g++ main.cpp Game.cpp Paddle.cpp Ball.cpp Render.cpp -o PongGame -mwindows -std=c++11 -lgdi32 -lwinmm
+
+g++ main.cpp Ball.cpp Paddle.cpp Game.cpp Render.cpp -o pong.exe -lgdi32 -lgdiplus -mwindows
+
+g++ -std=c++11 main.cpp Game.cpp Ball.cpp Paddle.cpp Render.cpp -o pong.exe -lgdi32 -lgdiplus -mwindows
+
+
+//run with this command//
+g++ -std=c++11 main.cpp Game.cpp Ball.cpp Paddle.cpp Render.cpp -o pong.exe -lgdi32 -lgdiplus -lwinmm -mwindows
+
+
+
+
+
+
+
+
+
